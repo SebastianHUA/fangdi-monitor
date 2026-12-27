@@ -14,7 +14,7 @@
 const http = require('http');
 const WebSocket = require('C:\\Users\\huaxi\\.workbuddy\\binaries\\node\\workspace\\node_modules\\ws');
 
-const CHROME = 'http://127.0.0.1:9222';
+const CHROME = 'http://localhost:9222';
 const PORT = process.argv[2]
   ? parseInt(process.argv[2], 10)
   : (process.env.CDP_PROXY_PORT ? parseInt(process.env.CDP_PROXY_PORT, 10) : 3456);
